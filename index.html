@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Lost & Found</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body style="--accent: #b5f788">
+  <main>
+    <header><p class="kicker">THE CAMPUS RECOVERY BOARD</p><h1>Campus Lost & Found</h1><p>Find what you left behind. Help someone else get it back.</p></header>
+    <p id="storage" role="status"></p>
+    <div class="grid"><section class="panel"><h2>Report an item</h2><form id="report"><label>Item name<input name="title" required maxlength="80" placeholder="e.g. Blue water bottle"></label><label>Report type<select name="type"><option>Lost</option><option>Found</option></select></label><label>Campus location<input name="place" required maxlength="80" placeholder="e.g. North Library"></label><label>Public description<textarea name="details" required maxlength="300" placeholder="Describe the item without sharing private details"></textarea></label><button>Add report</button></form></section><section class="panel"><h2>Recovery board</h2><label>Search reports<input id="search" placeholder="Item, location, or description"></label><label>Show<select id="filter"><option>All</option><option>Lost</option><option>Found</option><option>Resolved</option></select></label><ul id="results"></ul></section></div>
+  </main>
+</body>
+</html>
